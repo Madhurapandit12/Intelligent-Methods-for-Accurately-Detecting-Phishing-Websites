@@ -1,0 +1,4 @@
+1. Open Terminal/Command Promot
+2. Goto Project Directory
+3. Install libraries using - pip install -r requirements.txt
+4. Run Project - streamlit run main.py
